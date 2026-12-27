@@ -29,3 +29,7 @@ theme = "PaperMod"
   name = "Blog"
   url = "/posts/"
   weight = 3
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
