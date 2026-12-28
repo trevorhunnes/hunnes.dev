@@ -1,6 +1,6 @@
 baseURL = "https://hunnes.dev/"
 locale = "en-us"
-title = "My Personal Website"
+title = "Trevor Hunnes"
 theme = "PaperMod"
 
 [params]
@@ -12,7 +12,7 @@ theme = "PaperMod"
   ShowCodeCopyButtons = true
 
 [params.homeInfoParams]
-  Title = "Welcome to My Website"
+  Title = "Trevor's Blog"
   Content = "A place to share my thoughts, projects, experiences, and ideas."
 
 [[menu.main]]
