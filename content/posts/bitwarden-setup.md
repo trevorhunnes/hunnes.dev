@@ -3,7 +3,7 @@ title = "Bitwarden Setup"
 date = 2026-12-27
 draft = false
 +++
-# Steps for setting up bitawrden
+<!-- # Steps for setting up bitawrden -->
 
 ## Account set up
 

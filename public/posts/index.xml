@@ -13,8 +13,7 @@
       <link>http://localhost:1313/posts/bitwarden-setup/</link>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/bitwarden-setup/</guid>
-      <description>&lt;h1 id=&#34;steps-for-setting-up-bitawrden&#34;&gt;Steps for setting up bitawrden&lt;/h1&gt;
-&lt;h2 id=&#34;account-set-up&#34;&gt;Account set up&lt;/h2&gt;
+      <description>&lt;h2 id=&#34;account-set-up&#34;&gt;Account set up&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;Download &lt;a href=&#34;https://start.bitwarden.com/hubfs/PDF/bitwarden-security-readiness-kit.pdf&#34;&gt;Security Readiness Kit&lt;/a&gt;&lt;/p&gt;

@@ -21,8 +21,8 @@ theme = "PaperMod"
   weight = 1
 
 [[menu.main]]
-  name = "About"
-  url = "/about/"
+  name = "Now"
+  url = "/now/"
   weight = 2
 
 [[menu.main]]
