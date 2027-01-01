@@ -1,6 +1,7 @@
 +++
 title = "Now"
-description = "Learn more about me."
+description = "What I am doing right now"
+date = 2026-12-27
 draft = false
 +++
 

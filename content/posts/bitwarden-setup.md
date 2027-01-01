@@ -4,6 +4,16 @@ date = 2026-12-27
 draft = false
 +++
 <!-- # Steps for setting up bitawrden -->
+## Is Bitwarden Safe
+
+Bitwarden is unable to see anything that is stored on their servers because you have the only key. This means that, if Bitwarden is hacked, the only thing that the hacker can see is the encrypted data. While nothing is completely safe, this is much safer than other options. It allows you to have a very secure and random password for every website because you do not have to remeber the passwords. It is much safer than a physical notebook that can be lost or stollen, and it has the added benifit of being usable from anywhere. It can also help prevent phishing because passwords will only autofill on the exact site, not on a fake site meant to look like the real one.
+
+>[!Note] Open Source
+> Open source does not mean that bitwarden is less safe. In fact,
+> it means that bitwarden can be audited by third parties to ensure
+> that they are being honest about how they are storing user data,
+> keeping a no knowledge data base, and not putting in any secret back
+> doors.
 
 ## Account set up
 

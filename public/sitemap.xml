@@ -5,6 +5,9 @@
     <loc>http://localhost:1313/posts/bitwarden-setup/</loc>
     <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/now/</loc>
+    <lastmod>2026-12-27T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
@@ -12,8 +15,6 @@
     <lastmod>2026-12-27T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-  </url><url>
-    <loc>http://localhost:1313/now/</loc>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
   </url>

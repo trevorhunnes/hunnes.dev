@@ -13,53 +13,8 @@
       <link>http://localhost:1313/posts/bitwarden-setup/</link>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/bitwarden-setup/</guid>
-      <description>&lt;h2 id=&#34;account-set-up&#34;&gt;Account set up&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Download &lt;a href=&#34;https://start.bitwarden.com/hubfs/PDF/bitwarden-security-readiness-kit.pdf&#34;&gt;Security Readiness Kit&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Make sure to fill out form as we go&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Make a &lt;a href=&#34;https://bitwarden.com/help/master-password/&#34;&gt;Strong Master Password&lt;/a&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;use &lt;a href=&#34;https://diceware.dmuth.org/&#34;&gt;Diceware&lt;/a&gt; to generate a four word password&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://auth0.com/blog/dont-pass-on-the-new-nist-password-guidelines/#2--Eliminate-Periodic-Resets&#34;&gt;Long Passwords are better than complex passwords&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Set up MFA(Multi Factor Authentication) with an auth app you already have&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“something you know” (like a password)&lt;/li&gt;
-&lt;li&gt;“something you have” (like a phone)&lt;/li&gt;
-&lt;li&gt;“something you are” (like a fingerprint)&lt;/li&gt;
-&lt;li&gt;Can set up &lt;a href=&#34;https://www.yubico.com/product/yubikey-5c-nfc/?gadstype=pmaxecom&#34;&gt;Yubi&lt;/a&gt;
-key later if desired.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Family Orginizatio&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Would we want to all be in the family organization&lt;/li&gt;
-&lt;li&gt;Who would want to admin it&lt;/li&gt;
-&lt;li&gt;$47.88 Yearly&lt;/li&gt;
-&lt;li&gt;Can set up emergency sharing so a trusted family member can access secured
-acounts in an emergency.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Start with generating strong passwords for high risk accounts&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;email&lt;/li&gt;
-&lt;li&gt;bank/financial&lt;/li&gt;
-&lt;li&gt;disable browser and apple autofill&lt;/li&gt;
-&lt;/ul&gt;
-&lt;/li&gt;
-&lt;li&gt;
-&lt;p&gt;Updated less important passwords as you use them&lt;/p&gt;
-&lt;/li&gt;
-&lt;/ul&gt;</description>
+      <description>&lt;h2 id=&#34;is-bitwarden-safe&#34;&gt;Is Bitwarden Safe&lt;/h2&gt;
+&lt;p&gt;Bitwarden is unable to see anything that is stored on their servers because you have the only key. This means that if Bitwarden is hacked, the only thing that the hacker can see is the encrypted data. While nothing is completely safe, this is much safer than other options. It allows you to have a very secure and random password for every website because you do not have to remeber the passwords. It is much safer than a physical notebook that can be lost or stollen, and it has the added benifit of being usable from anywhere. It can also help prevent phishing because passwords will only autofill on the exact site, not on a fake site meant to look like the real one.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
